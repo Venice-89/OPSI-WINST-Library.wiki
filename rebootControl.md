@@ -8,7 +8,7 @@ Diese Funktion übernimmt dies über einen Simplen Aufruf und erleichtert so die
 
 ### **Counter:** 
 Kann die Zahl die als RebootCounter in die Registry eingetragen werden soll übernehmen oder den wert "auto" annehmen.\
-Nutzt man Auto, wird automatisch der aktuelle Wert aus der Registry gelesen (oder angelegt) und um 1 erhöht.\
+Nutzt man Auto, wird automatisch der aktuelle Wert aus der Registry gelesen (oder angelegt) und um 1 erhöht.
     
     
 ### **Modes:**
