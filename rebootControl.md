@@ -1,4 +1,3 @@
-## fhg_rebootcontrol ##
 Wenn währens eines scripts ein Neustart notwendig ist, das script danach aber "wissen" muss das der Rechner neugestartet wurde muss ein Flag in der 
 Registry gestezt werden.
 Diese Funktion übernimmt dies über einen Simplen Aufruf und erleichtert so die Lesbarkeit des OPSI-Scipts.
